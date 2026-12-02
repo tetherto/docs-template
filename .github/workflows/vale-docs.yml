@@ -70,8 +70,8 @@ on:
 env:
   # Bump both together. The checksum is the Linux_64-bit line from
   # vale_<version>_checksums.txt on the release page.
-  VALE_VERSION: "3.24.0"
-  VALE_SHA256: "867534ddb678abca7f214bc4706ead0922bd5252ffe8035fc227013f66c8b214"
+  VALE_VERSION: "3.29.0"
+  VALE_SHA256: "00356ae1bacd1160aa415664f3ed0d34ce9ef5319c61d31123a97366ea1a2f64"
 
 jobs:
   vale:
