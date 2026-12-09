@@ -14,20 +14,20 @@
     "registry": "https://npm.pkg.github.com"
   },
   "dependencies": {
-    "@takumi-rs/image-response": "^2.22.1",
     "@tetherto/docs-seo-core": "^1.0.0",
     "fumadocs-core": "^16.8.0",
     "fumadocs-ui": "^16.8.0",
     "glob": "^15.0.0",
     "gray-matter": "^4.0.3",
-    "react": "^19.2.3"
+    "react": "^19.2.3",
+    "takumi-js": "^2.22.1"
   },
   "peerDependencies": {
-    "@takumi-rs/image-response": "^2.22.1",
     "fumadocs-core": "^16.8.0",
     "fumadocs-ui": "^16.8.0",
     "next": "^15.0.0 || ^16.0.0",
-    "react": "^19.0.0"
+    "react": "^19.0.0",
+    "takumi-js": "^2.22.1"
   },
   "devDependencies": {
     "@types/react": "^19.1.13",
