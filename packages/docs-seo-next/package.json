@@ -20,10 +20,11 @@
     "react": "^19.0.0"
   },
   "devDependencies": {
+    "@types/node": "26.2.0",
     "@types/react": "^19.1.13",
     "fumadocs-core": "^16.8.0",
     "next": "^16.1.1",
     "react": "^19.2.3",
-    "typescript": "^5.9.2"
+    "typescript": "^7.0.2"
   }
 }
