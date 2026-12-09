@@ -3,8 +3,8 @@ import path from 'node:path';
 import React from 'react';
 import matter from 'gray-matter';
 import { getSlugs } from 'fumadocs-core/source';
-import { ImageResponse } from '@takumi-rs/image-response';
-import type { ImageResponseOptions } from '@takumi-rs/image-response';
+import { ImageResponse } from 'takumi-js/response';
+import type { ImageResponseOptions } from 'takumi-js/response';
 import { generate as OgTemplate } from 'fumadocs-ui/og';
 import { ogImageFileName, resolveOgImageFormat } from '../og-image-format';
 
