@@ -30,8 +30,9 @@
     "react": "^19.0.0"
   },
   "devDependencies": {
+    "@types/node": "26.2.0",
     "@types/react": "^19.1.13",
     "next": "^16.1.1",
-    "typescript": "^5.9.2"
+    "typescript": "^7.0.2"
   }
 }
